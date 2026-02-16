@@ -1,0 +1,41 @@
+.left {
+    margin-left: 20px;
+    width: 50%;
+    display: inline-block;
+}
+
+.right {
+
+    width: 48%;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.right h3 {
+    margin-top: 50px;
+    margin-right: 43px;
+    font-family: "Jost", sans-serif;
+    color: #37517e;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.right p {
+    margin-right: 50px;
+    font-style: italic !important;
+    color: color-mix(in srgb, var(--default-color), transparent 30%);
+    font-size: 1.2rem;
+}
+
+.left img {
+    margin-left: 60px;
+    max-width: 80%;
+    height: auto;
+}
+
+.main {
+    display: inline-block;
+    width: 100%;
+    margin: 50px;
+    padding: 40px;
+}
